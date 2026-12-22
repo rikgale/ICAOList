@@ -415,8 +415,8 @@ UP-B5705,SUNDAY,Sunday Airlines
 D-ANRQ,BEACH,Condor Flugdienst
 LY-HMD,WT,Royal Air Maroc
 LZ-EAI,EAF,Royal Air Maroc
-EI-HAF,FDX,FedEx Feeder
-EI-HAG,FDX,FedEx Feeder
+HAF,FDX,FedEx Feeder
+HAG,FDX,FedEx Feeder
 9G-ACC,DHL,Air Ghana
 N4649K,PRIME,Prime Air
 LY-SPU,KLJ,Wizz Air Malta
@@ -424,7 +424,7 @@ LY-SPU,KLJ,Wizz Air Malta
 9H-SAU,SEU,Wizz Air Malta
 9H-SAT,SEU,Wizz Air
 G-POWU,WT,Jet2
-EI-HIE,BCY,Lufthansa CityLine
+HIE,BCY,Lufthansa CityLine
 9H-HFI,HFM,Royal Air Maroc
 XU-727,SWM,SpiceJet
 XU-729,SWM,SpiceJet
@@ -605,3 +605,9 @@ CS-TSX,MMZ,LOT Polish Airlines
 9M-LCV,BNE,AirBorneo
 C-GDUZ,F,Air Canada
 C-FXCA,F,Air Canada
+EI-AZA,PRIME,Amazon Prime
+EI-AZB,PRIME,Amazon Prime
+EI-AZD,PRIME,Amazon Prime
+EI-AZE,PRIME,Amazon Prime
+EI-AZF,PRIME,Amazon Prime
+EI-AZG,PRIME,Amazon Prime
