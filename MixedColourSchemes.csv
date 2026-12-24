@@ -605,6 +605,9 @@ CS-TSX,MMZ,LOT Polish Airlines
 9M-LCV,BNE,AirBorneo
 C-GDUZ,F,Air Canada
 C-FXCA,F,Air Canada
+C-FTCA,F,Air Canada
+C-FPCA,F,Air Canada
+C-GHLU,F,Air Canada
 EI-AZA,PRIME,ASL Airlines Ireland
 EI-AZB,PRIME,ASL Airlines Ireland
 EI-AZD,PRIME,ASL Airlines Ireland
@@ -612,6 +615,8 @@ EI-AZE,PRIME,ASL Airlines Ireland
 EI-AZF,PRIME,ASL Airlines Ireland
 EI-AZG,PRIME,ASL Airlines Ireland
 EC-MOM,AEA,Austrian Airlines
+EI-HAF,FDX,FedEx Feeder
+EI-HAG,FDX,FedEx Feeder
 N619AZ,PRIME,Prime Air
 N613AZ,PRIME,Prime Air
 N571AZ,PRIME,Prime Air
